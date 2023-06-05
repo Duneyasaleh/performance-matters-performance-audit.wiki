@@ -3,29 +3,50 @@ Het best beoordeelde totaalpakket voor je website en e-mail)
 
 
 ## Analyse
-> https://pagespeed.web.dev/analysis/https-www-antagonist-nl/r8p9t0dkqu?form_factor=mobile
+### voor de snelste website 
+> https://pagespeed.web.dev/analysis/https-www-google-com/cbrp8pkgb3?form_factor=mobile
+Largest Contentful Paint (LCP): Google laadt de grootste inhoudselementen op de pagina in slechts 1,1 seconden. Dit zorgt voor een snelle weergave van de belangrijkste inhoud.
 
-1. Largest Contentful Paint (LCP)
+First Input Delay (FID): Google reageert vrijwel direct op gebruikersinteracties, met een vertraging van slechts 34 milliseconden. Hierdoor kunnen gebruikers snel navigeren en interageren met de zoekresultaten.
 
-Largest Contentful Paint (LCP): Het duurde gemiddeld 7,2 seconden voordat het grootste zichtbare element op de pagina werd geladen. Dit kan worden verbeterd om de pagina sneller te laten laden.
+Cumulative Layout Shift (CLS): Tijdens het laden van de pagina verschuiven de elementen op Google bijna niet onverwacht. Dit zorgt voor een stabiele en consistente weergave.
 
-First Contentful Paint (FCP): Het duurde gemiddeld 2,4 seconden voordat er iets zichtbaar werd op de pagina. Dit kan ook worden verbeterd om de zichtbaarheid van de inhoud sneller te maken.
+Andere opmerkelijke punten zijn:
 
-Total Blocking Time: Er was weinig tot geen vertraging bij het verwerken van interacties op de pagina, met een gemiddelde van 1.740 milliseconden. Dit is positief en betekent dat gebruikers soepel kunnen interageren met de pagina.
+First Contentful Paint (FCP): De eerste inhoud op de pagina wordt snel weergegeven, met een wachttijd van slechts 0,9 seconden.
 
-Cumulative Layout Shift (CLS): Er waren bijna geen onverwachte verschuivingen van elementen tijdens het laden van de pagina, met een waarde van 0.008. Dit zorgt voor een stabiele en consistente gebruikerservaring.
+Interaction to Next Paint (INP): Google reageert snel op de volgende interactie van de gebruiker, met een reactietijd van 303 milliseconden.
 
-Speed Index: De algehele visuele snelheid van de pagina was gemiddeld 6,4 seconden. Dit kan worden verbeterd om de pagina sneller en responsiever te maken.
+Time to First Byte (TTFB): De eerste byte van de website wordt snel geladen, met een wachttijd van 0,4 seconden. Dit betekent dat de server van Google efficiënt en snel reageert.
 
-Het is belangrijk om deze bevindingen te gebruiken om de laadtijd en gebruikerservaring van de website te verbeteren. Specifieke optimalisaties kunnen variëren op basis van de technische aspecten van de website en inhoud. Het onderzoek zelf kan gedetailleerdere aanbevelingen bevatten om deze doelen te bereiken.
-2. Cumulative Layout Shift (CLS)
-3. First Contentful Paint (FCP)
-4. Speed Index (SI)
-5. Total Blocking Time (TBT)
+Deze vereenvoudigde punten laten zien dat Google zich inzet voor een snelle en responsieve gebruikerservaring. Het laadt inhoud snel, reageert direct op interacties en zorgt voor een stabiele weergave van de pagina.
+ 
 
-![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/1b8e0864-bc0b-4ea1-b0b2-6cb6b456c913)
-![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/e84c86e6-4ed0-47f5-9144-b0c08db402e3)
-![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/ba6732b7-c0d0-4c28-a2d5-5cb4af0515dc)
-![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/4fd7bb79-ecc9-4b11-9e23-7c1268e6b468)
-![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/f6c33829-f5f9-4871-9a00-c6b2e778cc7a)
-![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/956bf23a-41da-4f52-837e-1315002bc08d)
+> https://pagespeed.web.dev/analysis/https-www-amazon-com/941mhz1dem?form_factor=mobile
+
+Amazon is een van de grootste e-commerceplatforms ter wereld. Het heeft een uitgebreide website met veel producten, afbeeldingen en functionaliteiten. Het testen van Amazon kan je inzicht geven in de prestaties van een complexe e-commercewebsite.
+
+![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/42e70f8d-c734-4a99-be6c-de5fc6010a05)
+
+
+
+voor Amazon:
+
+Largest Contentful Paint (LCP): Amazon laadt de grootste inhoudselementen op de pagina in ongeveer 1,6 seconden. Dit betekent dat het enige tijd kan duren voordat de belangrijkste inhoud zichtbaar is.
+
+First Input Delay (FID): Amazon reageert snel op gebruikersinteracties, met een vertraging van slechts 27 milliseconden. Dit betekent dat gebruikers snel kunnen navigeren en interageren met de website.
+
+Cumulative Layout Shift (CLS): Tijdens het laden van de pagina is er minimale verschuiving van de elementen, met een waarde van 0,01. Dit zorgt voor een stabiele en consistente weergave.
+
+Andere relevante statistieken zijn:
+
+First Contentful Paint (FCP): De eerste inhoud op de pagina wordt weergegeven in ongeveer 1,4 seconden. Dit betekent dat gebruikers snel visuele informatie kunnen zien wanneer ze Amazon openen.
+
+Interaction to Next Paint (INP): Amazon reageert vrij snel op de volgende interactie van de gebruiker, met een reactietijd van 178 milliseconden.
+
+Time to First Byte (TTFB): De eerste byte van de website wordt geladen in ongeveer 0,8 seconden. Dit geeft aan hoe snel de server van Amazon reageert en de initiële gegevens verzendt.
+
+Deze resultaten laten zien dat Amazon redelijk goed presteert op het gebied van laadtijd en responsiviteit. Hoewel er nog enige ruimte is voor verbetering, reageert de website snel op interacties en zorgt het voor een redelijk stabiele weergave van de pagina.
+
+![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/91594493-4d47-4a62-9696-46c2075699ab)
+
