@@ -6,6 +6,17 @@ Het best beoordeelde totaalpakket voor je website en e-mail)
 > https://pagespeed.web.dev/analysis/https-www-antagonist-nl/r8p9t0dkqu?form_factor=mobile
 
 1. Largest Contentful Paint (LCP)
+Largest Contentful Paint (LCP): Het duurde gemiddeld 7,2 seconden voordat het grootste zichtbare element op de pagina werd geladen. Dit kan worden verbeterd om de pagina sneller te laten laden.
+
+First Contentful Paint (FCP): Het duurde gemiddeld 2,4 seconden voordat er iets zichtbaar werd op de pagina. Dit kan ook worden verbeterd om de zichtbaarheid van de inhoud sneller te maken.
+
+Total Blocking Time: Er was weinig tot geen vertraging bij het verwerken van interacties op de pagina, met een gemiddelde van 1.740 milliseconden. Dit is positief en betekent dat gebruikers soepel kunnen interageren met de pagina.
+
+Cumulative Layout Shift (CLS): Er waren bijna geen onverwachte verschuivingen van elementen tijdens het laden van de pagina, met een waarde van 0.008. Dit zorgt voor een stabiele en consistente gebruikerservaring.
+
+Speed Index: De algehele visuele snelheid van de pagina was gemiddeld 6,4 seconden. Dit kan worden verbeterd om de pagina sneller en responsiever te maken.
+
+Het is belangrijk om deze bevindingen te gebruiken om de laadtijd en gebruikerservaring van de website te verbeteren. Specifieke optimalisaties kunnen variëren op basis van de technische aspecten van de website en inhoud. Het onderzoek zelf kan gedetailleerdere aanbevelingen bevatten om deze doelen te bereiken.
 2. Cumulative Layout Shift (CLS)
 3. First Contentful Paint (FCP)
 4. Speed Index (SI)
