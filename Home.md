@@ -5,6 +5,11 @@ Het best beoordeelde totaalpakket voor je website en e-mail)
 ## Analyse
 ### voor de snelste website 
 > https://pagespeed.web.dev/analysis/https-www-google-com/cbrp8pkgb3?form_factor=mobile
+
+## Google
+
+Google is een van de snelste en meest geoptimaliseerde websites ter wereld. Het heeft doorgaans een zeer snelle laadtijd en biedt een uitstekende gebruikerservaring. Het kan dienen als referentie voor een snelle website.
+
 Largest Contentful Paint (LCP): Google laadt de grootste inhoudselementen op de pagina in slechts 1,1 seconden. Dit zorgt voor een snelle weergave van de belangrijkste inhoud.
 
 First Input Delay (FID): Google reageert vrijwel direct op gebruikersinteracties, met een vertraging van slechts 34 milliseconden. Hierdoor kunnen gebruikers snel navigeren en interageren met de zoekresultaten.
@@ -29,8 +34,7 @@ Amazon is een van de grootste e-commerceplatforms ter wereld. Het heeft een uitg
 ![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/42e70f8d-c734-4a99-be6c-de5fc6010a05)
 
 
-
-voor Amazon:
+## voor Amazon:
 
 Largest Contentful Paint (LCP): Amazon laadt de grootste inhoudselementen op de pagina in ongeveer 1,6 seconden. Dit betekent dat het enige tijd kan duren voordat de belangrijkste inhoud zichtbaar is.
 
