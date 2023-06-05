@@ -6,6 +6,7 @@ Het best beoordeelde totaalpakket voor je website en e-mail)
 > https://pagespeed.web.dev/analysis/https-www-antagonist-nl/r8p9t0dkqu?form_factor=mobile
 
 1. Largest Contentful Paint (LCP)
+
 Largest Contentful Paint (LCP): Het duurde gemiddeld 7,2 seconden voordat het grootste zichtbare element op de pagina werd geladen. Dit kan worden verbeterd om de pagina sneller te laten laden.
 
 First Contentful Paint (FCP): Het duurde gemiddeld 2,4 seconden voordat er iets zichtbaar werd op de pagina. Dit kan ook worden verbeterd om de zichtbaarheid van de inhoud sneller te maken.
