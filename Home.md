@@ -5,6 +5,12 @@ Het best beoordeelde totaalpakket voor je website en e-mail)
 ## Analyse
 > https://pagespeed.web.dev/analysis/https-www-antagonist-nl/r8p9t0dkqu?form_factor=mobile
 
+1. Largest Contentful Paint (LCP)
+2. Cumulative Layout Shift (CLS)
+3. First Contentful Paint (FCP)
+4. Speed Index (SI)
+5. Total Blocking Time (TBT)
+
 ![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/1b8e0864-bc0b-4ea1-b0b2-6cb6b456c913)
 ![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/e84c86e6-4ed0-47f5-9144-b0c08db402e3)
 ![image](https://github.com/Duneyasaleh/performance-matters-performance-audit/assets/54691201/ba6732b7-c0d0-4c28-a2d5-5cb4af0515dc)
